@@ -1,1 +1,1 @@
-Welcome to the fun-bots wiki!
+Please navigate to our Documentation.
