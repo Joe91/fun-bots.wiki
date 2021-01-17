@@ -1,4 +1,3 @@
-# :grey_exclamation: Commands
 You can use Chat-Commands to manage the mod and their bots, just type the wanted command in the chat.
 
 ### :busts_in_silhouette: Static bot spawn
