@@ -1,0 +1,1 @@
+[Download latest release](https://github.com/Joe91/fun-bots/releases)
