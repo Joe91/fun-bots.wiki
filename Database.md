@@ -1,6 +1,6 @@
 If you contribute to `fun-bots` please don't use the `SQL` Library from `Venice Unleashed`. We has provided an own class named `Database`.
 
-### Create a Database-Table
+### :boom: Create a Database-Table
 ```lua
 Database:createTable('TestName', {
 	DatabaseField.ID,
@@ -15,7 +15,7 @@ Database:createTable('TestName', {
 });
 ```
 
-### Insert an Entry to the Database-Table
+### :heavy_plus_sign: Insert an Entry to the Database-Table
 ```lua
 local lastID = Database:insert('TestName', {
 	ID	= DatabaseField.NULL,
@@ -25,28 +25,28 @@ local lastID = Database:insert('TestName', {
 });
 ```
 
-### Delete an Entry on the Database-Table
+### :heavy_multiplication_x: Delete an Entry on the Database-Table
 ```lua
 Database:delete('TestName', {
 	ID	= 0
 });
 ```
 
-### Fetch a single Record from the Database-Table
+### :page_facing_up: Fetch a single Record from the Database-Table
 ```lua
 local single = Database:single('SELECT * FROM `TestName` WHERE `Key`=\'Hello\'');
 
 print(single);
 ```
 
-### Fetch all Records from the Database-Table
+### :book: Fetch all Records from the Database-Table
 ```lua
 local all = Database:fetch('SELECT * FROM `TestName` WHERE `Key`=\'Hello\'');
 
 print(all);
 ```
 
-### Count results from the Database-Table
+### :bulb: Count results from the Database-Table
 ```lua
 local count = Database:count('SELECT * FROM `TestName` WHERE `Key`=\'Hello\'');
 
