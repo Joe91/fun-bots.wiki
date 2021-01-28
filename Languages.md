@@ -10,6 +10,8 @@ For the Core, you must create the language file in the directory `ext/Shared/Lan
 
 Please use these template: [ext/Shared/Languages/DEFAULT.lua](https://github.com/Joe91/fun-bots/blob/fun-bots-bizzi/ext/Shared/Languages/DEFAULT.lua)
 
-### :rainbow_flag: Language build status [![Build status](https://ci.appveyor.com/api/projects/status/m32v0gb03s3lkgrk?svg=true)](https://ci.appveyor.com/project/Bizarrus/bizzi)
+### :rainbow_flag: Language build status
+
+[![Build status](https://ci.appveyor.com/api/projects/status/m32v0gb03s3lkgrk?svg=true)](https://ci.appveyor.com/project/Bizarrus/bizzi)
 
 Here you can see the status of the build process of our language files. With each commit, the language files are rebuildet.
