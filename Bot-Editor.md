@@ -1,5 +1,9 @@
-### BotEditor
-You can use [Commands](https://github.com/Joe91/fun-bots/wiki/Commands) to manage the Bots. Additional you can open the Bot-Editor InGame when you press the **F12** key:
+ > **WARNING:** Please be careful with the settings. If no password is set, any player can change the bots.
+ > 
+ > You can find more information on the [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) page.
+
+### Open the Bot-Editor
+You can open the Bot-Editor InGame when you press the **F12** key.
 
 ![BotEditor](https://github.com/Joe91/fun-bots/blob/fun-bots-bizzi/Screenshots/Editor.png?raw=true)
 
