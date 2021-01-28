@@ -74,3 +74,8 @@ StaticConfig = {
 	targetHeightDistanceWayPoint = 2-- distance the bots have to reach in height to continue with next Waypoint
 };
 ```
+
+### Information
+ > We automatically migrate your settings!
+ >
+ > Whether you are currently making changes to `Config.lua` or in the [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor), the latest changes are always applied.
