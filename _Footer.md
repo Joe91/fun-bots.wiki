@@ -1,1 +1,1 @@
-:floppy_disk: [Download latest release](https://github.com/Joe91/fun-bots/releases) | :date: [ToDo](https://github.com/Joe91/fun-bots/projects/1) | :beetle:[Bugs & Issues](https://github.com/Joe91/fun-bots/issues)
+:floppy_disk: [Download latest release](https://github.com/Joe91/fun-bots/releases)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀:date: [ToDo](https://github.com/Joe91/fun-bots/projects/1)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀:beetle:[Bugs & Issues](https://github.com/Joe91/fun-bots/issues)
