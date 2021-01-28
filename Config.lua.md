@@ -1,4 +1,6 @@
 All values can changed on the `ext/Shared/config.lua` file:
+
+### Default Configuration
 ```lua
 MAX_NUMBER_OF_BOTS	= 32;	-- maximum bots that can be spawned
 MAX_TRACE_NUMBERS	= 15;		-- maximum number of traces in one level
