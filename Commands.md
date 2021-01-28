@@ -51,7 +51,7 @@ With these commands you can record a path that can be used by bots (spawn way).
 
 > **WARNING:** Since the last release, shortcuts are modified!
  
-|Command|(Old) Shortcut| Description |
+|Command| Shortcut| Description |
 |--|--|--|
 |**!trace** `<opt: index>`| `F5` | `N/A` |
 |**!tracedone**| `F6` | `N/A` |
