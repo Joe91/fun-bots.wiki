@@ -1,3 +1,7 @@
+ > **WARNING:** Please be careful with the settings. If no password is set, any player can change the bots.
+ > 
+ > You can find more information on the [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) page.
+
 You can use Chat-Commands to manage the mod and their bots, just type the wanted command in the chat.
 
 ### :busts_in_silhouette: Static bot spawn
