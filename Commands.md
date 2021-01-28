@@ -53,13 +53,13 @@ With these commands you can record a path that can be used by bots (spawn way).
  
 |Command|(Old) Shortcut| Description |
 |--|--|--|
-|**!trace** `<opt: index>`| `F5`| `N/A` |
+|**!trace** `<opt: index>`| `F5` | `N/A` |
 |**!tracedone**| `F6` | `N/A` |
-|**!setpoint** `<opt: index>` | `F7` | `N/A` |
-|**!clearpoints** `<opt: index>`|`F8`| `N/A` |
-|**!savepaths**|`F12`| CAUTION: Server does't react anymore on this command. Just wait till done |
-|**!clearalltraces**|`F9` | `N/A` |
-|**!printtrans**| `F10` | `N/A` |
+|**!setpoint** `<opt: index>` | ~~`F7`~~ | `N/A` |
+|**!clearpoints** `<opt: index>`|~~`F8`~~| `N/A` |
+|**!savepaths**|~~`F12`~~| CAUTION: Server does't react anymore on this command. Just wait till done |
+|**!clearalltraces**|~~`F9`~~ | `N/A` |
+|**!printtrans**| ~~`F10`~~ | `N/A` |
 
 ### :low_brightness: More settings / commands
 Here are some more commands. Partly not tested jet.
