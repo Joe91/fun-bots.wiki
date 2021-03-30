@@ -76,3 +76,22 @@ A Full list of Permissions can found here:
 |`UserInterface.WaypointEditor.TraceReset`   	| Access to `Reset all Traces` Menu	|
 |	|	|
 |`UserInterface.Settings.*`   	| Grant **all permissions** to the **Settings** of the UserInterface 	|
+
+## Revoke Permission
+If you want to revoke an specific permission, you must put the **!** prefix to an `PermissionName`:
+
+> funbots.Permissions `<PlayerName>` **!**`<PermissionName>`
+
+For Example:
+
+> funbots.Permissions `ExampleUser` `!ChatCommands.KickAll`
+
+If you want to **revoke all permissions**, type only `!` as `PermissionName`:
+> funbots.Permissions `ExampleUser` `!`
+
+## List Permissions
+If you want to display current permissions for a player, please type only the RCON-Command **without** an `PermissionName`:
+
+> funbots.Permissions `<PlayerName>`
+
+As Player, you can use the InGame `ChatCommand` `!permissions` to list all your granted permissions.
