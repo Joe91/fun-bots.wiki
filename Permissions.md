@@ -4,7 +4,7 @@ Now, you can set permissions over RCON (You can use [ProCon](https://github.com/
 
 To set your initial permissions, you must execute following RCON-Command:
 
-> funbots.Permissions `<PlayerName>` `<PermissionName>`
+> funbots.Permissions `<PlayerNameOrGuid>` `<PermissionName>`
 
 For Example, if your **PlayerName** is `ExampleUser`:
 
@@ -80,7 +80,7 @@ A Full list of Permissions can found here:
 ## Revoke Permission
 If you want to revoke an specific permission, you must put the **!** prefix to an `PermissionName`:
 
-> funbots.Permissions `<PlayerName>` **!**`<PermissionName>`
+> funbots.Permissions `<PlayerNameOrGuid>` **!**`<PermissionName>`
 
 For Example:
 
@@ -92,6 +92,8 @@ If you want to **revoke all permissions**, type only `!` as `PermissionName`:
 ## List Permissions
 If you want to display current permissions for a player, please type only the RCON-Command **without** an `PermissionName`:
 
-> funbots.Permissions `<PlayerName>`
+> funbots.Permissions `<PlayerNameOrGuid>`
 
 As Player, you can use the InGame `ChatCommand` `!permissions` to list all your granted permissions.
+
+If you want to list all available stored permission, simly type `funbots.Permissions`.
