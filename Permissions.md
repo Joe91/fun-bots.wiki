@@ -47,6 +47,7 @@ A Full list of Permissions can found here:
 |`ChatCommands.Kill`   	| Access to `!kill` ChatCommand  	|
 |`ChatCommands.KillAll`   	| Access to `!killall` ChatCommand  	|
 |`ChatCommands.GetNodes`   	| Access to `!getnodes` ChatCommand  	|
+|`ChatCommands.SendNodes`   	| Access to `!sendnodes` ChatCommand  	|
 |`ChatCommands.Trace`   	| Access to `!trace` ChatCommand  	|
 |`ChatCommands.TraceDone`   	| Access to `!tracedone` ChatCommand  	|
 |`ChatCommands.ClearTrace`   	| Access to `!cleartrace` ChatCommand  	|
