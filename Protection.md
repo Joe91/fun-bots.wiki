@@ -1,3 +1,7 @@
+>  # **WARNING**
+>  ## **THIS CONFIGURATION WILL BE DEPRECATED!**
+> 
+>  Take a look into [Permissions](https://github.com/Joe91/fun-bots/wiki/Permissions), this Feature will be used in the next main release!
 
 By default, the Bot-Editor can be opened for all players. You've get an information if the Bot-Editor is not protected.
 
