@@ -1,6 +1,8 @@
 If you want to translate the mod in some other languages, you must create two language files.
 
 ### :ledger: UI
+> **DEPRECATION:** With `Version 2.0.0`, language files not exist anymore in JavaScript. All these will now managed by LUA.
+
 For the UI, you must create the language file in the directory `webui/languages/[xx_XX].js`. Please rename `[xx_XX]` to the new language code.
 
 Please use these template: [webui/languages/DEFAULT.js](https://github.com/Joe91/fun-bots/blob/fun-bots-bizzi/webui/languages/DEFAULT.js)
