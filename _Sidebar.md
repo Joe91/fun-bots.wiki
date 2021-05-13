@@ -1,7 +1,9 @@
 ## General
 - :cd: Installation :hourglass:
 - :gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
--  :grey_exclamation:   [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
+- :file_folder: `Behavior`
+  - :grey_exclamation: [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
+  -  :zap: ​ RCON :hourglass:
 - :file_folder: `Editors`
   - :triangular_ruler: [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor)
   -  :round_pushpin: ​ Waypoint-Editor :hourglass:
