@@ -1,4 +1,5 @@
 ## General
+
 <div class="none"></div>
 - :cd: Installation
 - :gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
