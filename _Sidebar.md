@@ -1,5 +1,5 @@
 ## General
-- :cd: Installation
+- :cd: Installation :hourglass:
 - :gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
 -  :grey_exclamation:   [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
 - :file_folder: `Editors`
