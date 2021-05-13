@@ -2,6 +2,7 @@
 - :file_folder: `Getting Started`
   - :cd: Installation :hourglass:
   - :gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
+  - :key: [Permissions](https://github.com/Joe91/fun-bots/wiki/Permissions)
 - :file_folder: `Behavior`
   - :grey_exclamation: [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
   -  :zap: ​ RCON :hourglass:
