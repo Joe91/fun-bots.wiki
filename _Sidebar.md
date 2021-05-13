@@ -1,23 +1,26 @@
-# Usage
-:grey_exclamation: [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
+## General
 
-:gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
+- :cd: Installation
+- :gear: [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua)
+-  :grey_exclamation:   [Commands](https://github.com/Joe91/fun-bots/wiki/Commands)
+- :file_folder: `Editors`
+  - :triangular_ruler: [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor)
+  -  :round_pushpin: ​ Waypoint-Editor :hourglass:
 
-:triangular_ruler: [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor)
+**Old Pages**
 
 :warning: [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) `DEPRECATED`
 
-# Contributing
-:rainbow_flag: [Languages](https://github.com/Joe91/fun-bots/wiki/Languages)
+## Contributing
+- :rainbow_flag: [Languages](https://github.com/Joe91/fun-bots/wiki/Languages)
+- :file_cabinet: [Database](https://github.com/Joe91/fun-bots/wiki/Database)
 
-:file_cabinet: [Database](https://github.com/Joe91/fun-bots/wiki/Database)
-
-## Guidelines
+### Guidelines
 
 - :books: ​[Documentation](https://github.com/Joe91/fun-bots/wiki/Documentation)
-- Code-Style (working progress)
+- Code-Style :hourglass:
 
-## Docs
+### Docs
 
 - :file_folder: ​`Server/`
 
@@ -61,3 +64,5 @@
 > **Legend**
 >
 > :closed_book: Constant | :copyright: Class | :file_folder: Folder​
+>
+> :hourglass: Page is under construction
