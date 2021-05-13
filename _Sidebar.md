@@ -51,7 +51,7 @@
       - :copyright: ​[WaypointEditor](https://github.com/Joe91/fun-bots/wiki/WaypointEditor)
 
     - :copyright: ​[UI](https://github.com/Joe91/fun-bots/wiki/UI)
-    - :copyright: ​[SettingsDefinition](https://github.com/Joe91/fun-bots/wiki/SettingsDefinition)
+    - :closed_book: [SettingsDefinition](https://github.com/Joe91/fun-bots/wiki/SettingsDefinition)
 
 > **Legend**
 >
