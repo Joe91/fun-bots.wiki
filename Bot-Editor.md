@@ -3,7 +3,7 @@
  > You can find more information on the [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) page.
 
 ### Open the Bot-Editor
-You can open the Bot-Editor InGame when you press the **F12** key.
+You can open the Bot-Editor InGame when you press the <kbd>F12</kbd> key.
 
 ![BotEditor](https://github.com/Joe91/fun-bots/blob/fun-bots-bizzi/Screenshots/Editor.png?raw=true)
 

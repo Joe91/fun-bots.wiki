@@ -1,4 +1,4 @@
-All values can changed on the `ext/Shared/config.lua` file.
+All values can changed on the `ext/Shared/Config.lua` file.
 
 ### Default Configuration
 ```lua

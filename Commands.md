@@ -50,16 +50,16 @@ If you use respawn, all Bots will respawn after they have been killed.
 With these commands you can record a path that can be used by bots (spawn way).
 
 > **WARNING:** Since the last release, shortcuts are modified!
- 
+
 |Command| Shortcut| Description |
 |--|--|--|
-|**!trace** `<opt: index>`| `F5` | `N/A` |
-|**!tracedone**| `F6` | `N/A` |
-|**!setpoint** `<opt: index>` | ~~`F7`~~ | `N/A` |
-|**!clearpoints** `<opt: index>`|~~`F8`~~| `N/A` |
-|**!savepaths**|~~`F12`~~| CAUTION: Server does't react anymore on this command. Just wait till done |
-|**!clearalltraces**|~~`F9`~~ | `N/A` |
-|**!printtrans**| ~~`F10`~~ | `N/A` |
+|**!trace** `<opt: index>`| <kbd>F5</kbd> | `N/A` |
+|**!tracedone**| `<kbd>F6</kbd>` | `N/A` |
+|**!setpoint** `<opt: index>` | ~~<kbd>F7</kbd>~~ | `N/A` |
+|**!clearpoints** `<opt: index>`|~~<kbd>F8</kbd>~~| `N/A` |
+|**!savepaths**|~~<kbd>F12</kbd>~~| CAUTION: Server does't react anymore on this command. Just wait till done |
+|**!clearalltraces**|~~<kbd>F9</kbd>~~ | `N/A` |
+|**!printtrans**| ~~<kbd>F10</kbd>~~ | `N/A` |
 
 ### :low_brightness: More settings / commands
 Here are some more commands. Partly not tested jet.
