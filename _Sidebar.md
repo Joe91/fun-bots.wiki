@@ -5,7 +5,7 @@
 
 :triangular_ruler: [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor)
 
-:warning: [Protection](https://github.com/Joe91/fun-bots/wiki/Protection)
+:warning: [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) `DEPRECATED`
 
 # Contributing
 :rainbow_flag: [Languages](https://github.com/Joe91/fun-bots/wiki/Languages)
