@@ -12,6 +12,11 @@
 
 :file_cabinet: [Database](https://github.com/Joe91/fun-bots/wiki/Database)
 
+## Guidelines
+
+- :books: ​[Documentation](https://github.com/Joe91/fun-bots/wiki/Documentation)
+- Code-Style (working progress)
+
 ## Docs
 
 - :file_folder: ​`Server/`
