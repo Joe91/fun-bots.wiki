@@ -1,4 +1,4 @@
-Since the `Version XXXX` we had remove the old protection mode over an passwort (`Config.settingsPassword`).
+Since the `Version 2.0.0` we had remove the old protection mode over an passwort (`Config.settingsPassword`).
 
 Now, you can set permissions over RCON (You can use [ProCon](https://github.com/AdKats/Procon-1/releases) to connect with your GameServer).
 
