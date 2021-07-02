@@ -1,28 +1,9 @@
-Please navigate to our Documentation.
+Welcome to the 🤖 fun-bots 🤖 wiki!
 
-# Usage
+### 👋 Quick Help
+- Want to [install](https://github.com/Joe91/fun-bots/wiki/basic-installation) or [upgrade](https://github.com/Joe91/fun-bots/wiki/) fun-bots? 
+- Want to see [which maps & gamemodes are supported](https://github.com/Joe91/fun-bots/wiki/Supported-maps) or create your [custom traces](https://github.com/Joe91/fun-bots/wiki/)?
+- Got a [question](https://github.com/Joe91/fun-bots/discussions/categories/q-a) that is not answered in this wiki?
 
-| [Commands](https://github.com/Joe91/fun-bots/wiki/Commands) |
-| :-------------: |
-|    :grey_exclamation: |
-
-| [Configuration](https://github.com/Joe91/fun-bots/wiki/Config.lua) |
-| :-------------: |
-|    :gear: |
-
-| [Bot-Editor](https://github.com/Joe91/fun-bots/wiki/Bot-Editor) |
-| :-------------: |
-|    :triangular_ruler:  |
-
-|  [Protection](https://github.com/Joe91/fun-bots/wiki/Protection) |
-| :-------------: |
-|   :warning:  |
-
-# Contributing
-|  [Languages](https://github.com/Joe91/fun-bots/wiki/Languages) |
-| :-------------: |
-|   :rainbow_flag:  |
-
-|  [Database](https://github.com/Joe91/fun-bots/wiki/Database) |
-| :-------------: |
-|   :file_cabinet:  |
+### Important right now
+This will be coming soon
