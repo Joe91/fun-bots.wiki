@@ -23,6 +23,7 @@
   <summary>:gear: Traces & Pathfinding</summary>
 
 * [:round_pushpin: Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
+* [:round_pushpin: Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
 </details>
 
 ### :file_folder: Contribution
