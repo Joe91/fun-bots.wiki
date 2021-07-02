@@ -22,5 +22,5 @@
 * [:round_pushpin: Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
 </details>
 
-### :file_folder: Development
+### :file_folder: Contribution
 Coming Soon!
