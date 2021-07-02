@@ -1,9 +1,10 @@
 ### :file_folder: Setup & Configuration
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: Installation </summary>
+  <summary>:gear: Installation & Upgrading </summary>
 
 * [:round_pushpin: Basic installation](https://github.com/Joe91/fun-bots/wiki/basic-installation)
+* [:round_pushpin: Upgrading](https://github.com/Joe91/fun-bots/wiki/upgrading)
 </details>
 
 <!-- Configuration related to customizing fun-bots to yourself. (Not advanced stuff) -->
