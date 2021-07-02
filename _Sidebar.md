@@ -1,4 +1,4 @@
-🏠 [Home](https://github.com/Joe91/fun-bots/wiki)
+### 🏠 [Home](https://github.com/Joe91/fun-bots/wiki)
 
 ### :file_folder: Setup & Configuration
 <!-- Basics on installing it on a server -->
