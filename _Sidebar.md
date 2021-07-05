@@ -27,4 +27,9 @@
 </details>
 
 ### :file_folder: Contribution
-Coming Soon!
+<!-- Basics on installing it on a server -->
+<details>
+  <summary>:gear: Github Project</summary>
+
+* [:round_pushpin: Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
+</details>
