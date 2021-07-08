@@ -54,7 +54,26 @@ You can create a separate spawn point by using the `A spawn` objective. Please n
 ### Infantry path for Rush
 The following paths are required to create a full map trace for any Rush gamemode.
 
-This will be available soon.
+- you need a base path for every defender-base and every attacker base (attacker-bases are the defender base from one index before, if no own base is defined)
+- you need paths around each mcom (not directly at, but around)
+- you need very short paths directly on the mcomcs
+- you need paths from every attacker-base to the mcoms
+- you need paths connecting the mcomcs of the current stage
+- you need paths from the mcoms to the next mcoms (after they are destroyed)
+
+--> pictures coming soon ;-)
+
+### Some special things
+Naming of the objectives:
+You need to use correct indexes:
+- mcoms start with index 1 up to the last mcom.
+	- `mcom 1`, `mcom 2`, `mcom 3`, ...
+- bases start with definding Base 1:
+	- `base ru 1`, `base ru 2`, `base ru 3`,
+	- `base ru 0` == `base us 1`
+	- no need to create attacking bases, but it makes it a lot easier to create separated ones
+- the paths directly at the mcoms have to be labeled like this:
+	- path on mcom 1: `mcom 1 interact` and so on...
 
 ## Creating a land-vehicle path
 The following paths are used by bots for land vehicles.
