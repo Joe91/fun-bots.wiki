@@ -16,6 +16,7 @@
 * [:round_pushpin: Basic configuration](https://github.com/Joe91/fun-bots/wiki/Basic-Configuration)
 * [:round_pushpin: Permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions)
 * [:round_pushpin: Commands](https://github.com/Joe91/fun-bots/wiki/Basic-Commands)
+* [:round_pushpin: Telemetry](https://github.com/Joe91/fun-bots/wiki/Basic-Telemetry)
 </details>
 
 <!-- Help related to the waypoint editor, creating traces and more -->
