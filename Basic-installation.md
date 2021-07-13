@@ -1,4 +1,8 @@
+[![Support Server](https://img.shields.io/discord/862736286774198322.svg?label=Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/K44VsQsKnx)
+
 Before setting up fun-bots, you need to have a [Venice Unleashed](https://veniceunleashed.net/) server setup. [How do I setup a Venice Unleashed server?](https://docs.veniceunleashed.net/hosting/prereq/) Please note that we cannot help you with setting up your Venice Unleashed server.
+
+Need even more help? [Ask the community on the Discord server](https://discord.gg/K44VsQsKnx).
 
 ### 💻 Hardware Requirements
 We recommend at least the following hardware:
