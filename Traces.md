@@ -35,7 +35,7 @@ Just like the deployment point, we need to add the objective `A` to the path aro
 You do not need to give this an objective, bots will automatically use the appropriate path between two points.
    
 4. You need to create a path around all other flags (flag B, C, D, etc.), just like in the 2nd example.
-Create a path between all other flags (Colored orange on the image below). Every flag should be connected to each-other. Label the paths with all the connecting objectives.
+Create a path between all other flags (Colored orange on the image below). Every flag should be connected to each-other. Label the paths with all the connecting objectives. For exampe a path connectiong `A` and `B` has to have these two objectives on it.
 
 5. Save it (Go to `CLIENT` in the `WAYPOINT-EDITOR`, and click `SAVE`. Do the same for the `SERVER` button.)
 You should receive confirmation (yell) once it's saved.
