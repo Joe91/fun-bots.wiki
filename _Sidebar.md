@@ -33,4 +33,5 @@
   <summary>:gear: Github Project</summary>
 
 * [:round_pushpin: Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
+* [:round_pushpin: Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
 </details>
