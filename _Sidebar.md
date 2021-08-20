@@ -27,6 +27,13 @@
 * [:round_pushpin: Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
 </details>
 
+<!-- How to ues -->
+<details>
+  <summary>:gear: How to use?</summary>
+
+* [:round_pushpin: Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
+</details>
+
 ### :file_folder: Contribution
 <!-- Basics on installing it on a server -->
 <details>
