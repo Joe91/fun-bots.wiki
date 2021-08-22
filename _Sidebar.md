@@ -42,3 +42,11 @@
 * [:round_pushpin: Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
 * [:round_pushpin: Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
 </details>
+
+### :file_folder: Technicalities
+<!-- Basics on installing it on a server -->
+<details>
+  <summary>:gear: idk</summary>
+
+* [:round_pushpin: The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
+</details>
