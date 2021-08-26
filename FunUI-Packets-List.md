@@ -56,7 +56,14 @@ This will show a notification above all other elements on the user's screen.
 | Key | Type | Description | Note | Required |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | uuid | UUID | Unique ID for notification | Used to alter an existing alert | Yes |
+| text| string | Text to show on the alert | - | Yes |
+| expiration | long | Time in milliseconds before the notification disappears, if -1 it'll stay on there forever (can be removed using the UUID later) | - | Yes |
 | icon | icon object | See icon object  | - | No |
+
+**Example:**
+```Lua
+{uuid = MathUtils:RandomGuid(), text = "Example demo", expiration = 5000, icon = {icon = "fas-fa-user", color = "success"} }
+```
 
 #### Icon object
 Used to show icon next-to notification, if null it will show no icon next-to the notification.
@@ -67,3 +74,7 @@ Used to show icon next-to notification, if null it will show no icon next-to the
 | color | string | A valid color| - | No |
 
 *Example:* `{icon = "fas-fa-user", color = "success"}`
+
+
+## SHOW_ALERT
+This will show an alert box with options for the user to select.
