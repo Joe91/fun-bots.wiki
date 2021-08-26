@@ -14,15 +14,17 @@ Incoming packets can be tested using the Venice Unleashed UI debugger or using t
 3. The console is automatically opened upon opening the debugger.
 
 #### Functions
-| Function | Second Header |
+| Function | Description |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
+| FUI_SEND(packetId: string, packetData: JSON)  | Simulate the web page sending a JSON packet to the Venice Unleashed client. This packet can be viewed in the Venice Unleashed game console. |
 
 ### Using webbrowser
 Open the `WebUI/index.html` using a browser (Chromium based browser recommended) and open the `F12 console`.
 
+#### Functions
+| Function | Description |
+| ------------- | ------------- |
+| FUI_SEND(packetId: string, packetData: JSON)  | Simulate the web page sending a JSON packet to the Venice Unleashed client. The result of this function cannot be tracked due it not being able to be received by the client. |
 
 ## List
 BLA BLA BLA
