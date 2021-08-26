@@ -45,3 +45,25 @@ BLA BLA BLA
 | Packet ID | Structure | Description | Note |
 | ------------- | ------------- | ------------- | ------------- |
 | `TOGGLE_UI`  | {status: bool}  | Show or hide the UI  | Identical for incoming |
+
+# Packet Information
+BLA BLA BLA
+
+## SHOW_NOTIFICATION
+This will show a notification above all other elements on the user's screen.
+
+### Body
+| Key | Type | Description | Note | Required |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| uuid | UUID | Unique ID for notification | Used to alter an existing alert | Yes |
+| icon | icon object | See icon object  | - | No |
+
+#### Icon object
+Used to show icon next-to notification, if null it will show no icon next-to the notification.
+
+| Key | Type | Description |Required |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| icon| string | A [font-awesome](https://fontawesome.com/v5.15/icons) icon (eg. "fas fa-user")| Yes |
+| color | string | A valid color| - | No |
+
+*Example:* `{icon = "fas-fa-user", color = "success"}`
