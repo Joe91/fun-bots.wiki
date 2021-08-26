@@ -1,7 +1,7 @@
 TBA
 
 # Incoming
-BLA BLA BLA
+List of packets coming into the Venice Unleashed client from the WebUI (WebUI to client, client handles these packets)
 
 ## Testing
 Incoming packets can be tested using the Venice Unleashed UI debugger or using the Venice Unleashed integrated debugger for WebUI.
@@ -45,9 +45,8 @@ BLA BLA BLA
 | Packet ID | Structure | Description | Note |
 | ------------- | ------------- | ------------- | ------------- |
 | `TOGGLE_UI`  | {status: bool}  | Show or hide the UI  | Identical for incoming |
-
-# Packet Information
-BLA BLA BLA
+| `SHOW_NOTIFICATION`  | **See:** SHOW_NOTIFICATION | Show a notification on the screen  | - |
+| `SHOW_ALERT`  | **See:** SHOW_ALERT | Show a dialog box on the screen  | - |
 
 ## SHOW_NOTIFICATION
 This will show a notification above all other elements on the user's screen.
