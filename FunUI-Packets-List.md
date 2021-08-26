@@ -62,7 +62,7 @@ This will show a notification above all other elements on the user's screen.
 
 **Example:**
 ```Lua
-{uuid = MathUtils:RandomGuid(), text = "Example demo", expiration = 5000, icon = {icon = "fas-fa-user", color = "success"} }
+{uuid = MathUtils:RandomGuid(), text = "Example demo", expiration = 5000, icon = {icon = "fas-fa-user", color = "success", animation = "rubberBand"}}
 ```
 
 #### Icon object
