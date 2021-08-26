@@ -68,12 +68,13 @@ This will show a notification above all other elements on the user's screen.
 #### Icon object
 Used to show icon next-to notification, if null it will show no icon next-to the notification.
 
-| Key | Type | Description |Required |
+| Key | Type | Description | Required |
 | ------------- | ------------- | ------------- | ------------- |
 | icon| string | A [font-awesome](https://fontawesome.com/v5.15/icons) icon (eg. "fas fa-user")| Yes |
-| color | string | A valid color| - | No |
+| color | string | A valid color | No |
+| animation | string | A valid **attention seeker** [animate.css](https://animate.style/) name | No |
 
-*Example:* `{icon = "fas-fa-user", color = "success"}`
+*Example:* `{icon = "fas-fa-user", color = "success", animation = "rubberBand"}`
 
 
 ## SHOW_ALERT
