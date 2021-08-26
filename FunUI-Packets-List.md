@@ -62,7 +62,7 @@ This will show a notification above all other elements on the user's screen.
 Used to show icon next-to notification, if null it will show no icon next-to the notification.
 
 | Key | Type | Description |Required |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | icon| string | A [font-awesome](https://fontawesome.com/v5.15/icons) icon (eg. "fas fa-user")| Yes |
 | color | string | A valid color| - | No |
 
