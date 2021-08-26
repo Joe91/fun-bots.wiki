@@ -4,7 +4,25 @@ TBA
 BLA BLA BLA
 
 ## Testing
-BLA BLA BLA
+Incoming packets can be tested using the Venice Unleashed UI debugger or using the Venice Unleashed integrated debugger for WebUI.
+
+### Using the integrated debugger (recommended)
+> *Note:* You can view on how to enable and use the Venice Unleashed WebUI debugger on their [documentation page](https://docs.veniceunleashed.net/general/args/).
+
+1. Launch a game using the `-dwebui` flag and open the debugger located on `127.0.0.1:8884`
+2. Join a server having fun-bots enabled and running and open the `fun-bots` debugger.
+3. The console is automatically opened upon opening the debugger.
+
+#### Functions
+| Function | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+### Using webbrowser
+Open the `WebUI/index.html` using a browser (Chromium based browser recommended) and open the `F12 console`.
+
 
 ## List
 BLA BLA BLA
