@@ -46,8 +46,9 @@
 ### :file_folder: Technicalities
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: idk</summary>
+  <summary>:gear: Configurations</summary>
 
+* [:round_pushpin: Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
 * [:round_pushpin: The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
 </details>
 <!-- Basics on installing it on a server -->
