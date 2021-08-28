@@ -4,9 +4,9 @@ The following maps are currently officially supported.
 |   	   	| Technical Name | Name | Infantry supported gamemodes |   Vehicle Supported gamemodes |
 |---	|---	|---	|---	|---	|
 |   ![image](https://user-images.githubusercontent.com/57008952/124316245-9a38c380-db75-11eb-9bad-d248e002fd21.png)     |   `MP_001`	| **Grand Bazaar** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316273-a3c22b80-db75-11eb-86fc-ad43486a6b61.png)     |   `MP_003`	| **Teheran Highway** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316273-a3c22b80-db75-11eb-86fc-ad43486a6b61.png)     |   `MP_003`	| **Teheran Highway** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316281-a886df80-db75-11eb-986d-4576205d0ea9.png)     |   `MP_007`	| **Caspian Border** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316354-c5231780-db75-11eb-9c0c-e2fd4e8b580f.png) 	|   `MP_011`	| **Seine Crossing** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316354-c5231780-db75-11eb-9c0c-e2fd4e8b580f.png) 	|   `MP_011`	| **Seine Crossing** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316386-d0764300-db75-11eb-8ee7-87684f0ec4d7.png)	|   `MP_012`	| **Operation Firestorm** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316409-d835e780-db75-11eb-986c-d4c942686e80.png) 	|   `MP_013`	| **Damavand Peak** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316435-e2f07c80-db75-11eb-9352-7d9865199731.png) 	|   `MP_017`	| **Noshahr Canals** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | - |
@@ -29,7 +29,7 @@ The following maps are currently officially supported.
 |   ![image](https://user-images.githubusercontent.com/57008952/124316901-98233480-db76-11eb-80bd-baf046552122.png) 	|   `XP4_Quake`	| **Epicenter** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small`, `CQ Large` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316914-a07b6f80-db76-11eb-82cb-2396a2828b76.png) 	|   `XP4_Parl`	| **Azadi Palace** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316932-a83b1400-db76-11eb-99ad-926721cfbb09.png) 	|   `XP5_001`	| **Operation Riverside** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316951-aec98b80-db76-11eb-816d-140f9614359e.png) 	|   `XP5_002`	| **Nebandan Flats** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316951-aec98b80-db76-11eb-816d-140f9614359e.png) 	|   `XP5_002`	| **Nebandan Flats** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Large` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316976-b8eb8a00-db76-11eb-8207-addf58c94317.png) 	|   `XP5_003`	| **Kiasar Railroad** | `TDM`, `TDM CQ`, `SDM`, `CTF`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316988-bee16b00-db76-11eb-96f4-fc714fcf6fce.png) 	|   `XP5_004`	| **Sabalan Pipeline** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
 
