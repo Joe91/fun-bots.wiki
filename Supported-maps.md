@@ -29,7 +29,7 @@ The following maps are currently officially supported.
 |   ![image](https://user-images.githubusercontent.com/57008952/124316901-98233480-db76-11eb-80bd-baf046552122.png) 	|   `XP4_Quake`	| **Epicenter** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small`, `CQ Large` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316914-a07b6f80-db76-11eb-82cb-2396a2828b76.png) 	|   `XP4_Parl`	| **Azadi Palace** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316932-a83b1400-db76-11eb-99ad-926721cfbb09.png) 	|   `XP5_001`	| **Operation Riverside** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316951-aec98b80-db76-11eb-816d-140f9614359e.png) 	|   `XP5_002`	| **Nebandan Flats** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Large` |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316951-aec98b80-db76-11eb-816d-140f9614359e.png) 	|   `XP5_002`	| **Nebandan Flats** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316976-b8eb8a00-db76-11eb-8207-addf58c94317.png) 	|   `XP5_003`	| **Kiasar Railroad** | `TDM`, `TDM CQ`, `SDM`, `CTF`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316988-bee16b00-db76-11eb-96f4-fc714fcf6fce.png) 	|   `XP5_004`	| **Sabalan Pipeline** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
 
