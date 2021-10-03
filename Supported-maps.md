@@ -5,10 +5,10 @@ The following maps are currently officially supported.
 |---	|---	|---	|---	|---	|
 |   ![image](https://user-images.githubusercontent.com/57008952/124316245-9a38c380-db75-11eb-9bad-d248e002fd21.png)     |   `MP_001`	| **Grand Bazaar** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316273-a3c22b80-db75-11eb-86fc-ad43486a6b61.png)     |   `MP_003`	| **Teheran Highway** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | `CQ Small` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316281-a886df80-db75-11eb-986d-4576205d0ea9.png)     |   `MP_007`	| **Caspian Border** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316281-a886df80-db75-11eb-986d-4576205d0ea9.png)     |   `MP_007`	| **Caspian Border** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large`, `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316354-c5231780-db75-11eb-9c0c-e2fd4e8b580f.png) 	|   `MP_011`	| **Seine Crossing** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316386-d0764300-db75-11eb-8ee7-87684f0ec4d7.png)	|   `MP_012`	| **Operation Firestorm** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316409-d835e780-db75-11eb-986c-d4c942686e80.png) 	|   `MP_013`	| **Damavand Peak** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large` |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316386-d0764300-db75-11eb-8ee7-87684f0ec4d7.png)	|   `MP_012`	| **Operation Firestorm** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large`, `CQ Small` |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316409-d835e780-db75-11eb-986c-d4c942686e80.png) 	|   `MP_013`	| **Damavand Peak** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Large`, `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316435-e2f07c80-db75-11eb-9352-7d9865199731.png) 	|   `MP_017`	| **Noshahr Canals** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316457-eab02100-db75-11eb-8cde-ef8fd4e20c71.png)	|   `MP_018`	| **Kharg Island** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316492-f26fc580-db75-11eb-9a27-cffec0fc8564.png)	|   `MP_Subway`	| **Operation Metro** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large`| - |
