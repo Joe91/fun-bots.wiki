@@ -3,6 +3,8 @@
 ## Managing a user's permission
 *At this time, you can only manage someone's permissions using [Procon](https://docs.veniceunleashed.net/hosting/rcon/).*
 
+You can also modify the Config.lua and ignore the permissions completely by setting the var "IgnorePermissions" to "true".
+
 When in Procon, you need to open the console to enter commands.
 
 ![image](https://user-images.githubusercontent.com/57008952/124307776-96eb0b00-db68-11eb-9076-8d39d532fc76.png)
