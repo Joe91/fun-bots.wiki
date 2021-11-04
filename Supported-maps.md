@@ -1,5 +1,5 @@
 ### :world_map: Supported Maps
-The following maps are currently officially supported.
+The following maps are currently officially supported. (v2.3.0-dev10)
 
 |   	   	| Technical Name | Name | Infantry supported gamemodes |   Vehicle Supported gamemodes |
 |---	|---	|---	|---	|---	|
@@ -13,9 +13,9 @@ The following maps are currently officially supported.
 |   ![image](https://user-images.githubusercontent.com/57008952/124316457-eab02100-db75-11eb-8cde-ef8fd4e20c71.png)	|   `MP_018`	| **Kharg Island** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316492-f26fc580-db75-11eb-9a27-cffec0fc8564.png)	|   `MP_Subway`	| **Operation Metro** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small`, `CQ Large`| - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316546-0a474980-db76-11eb-9a00-48a44d38de9d.png) 	|   `XP1_001`	| **Strike at Karkand** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `Assault` | `Assault` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316582-19c69280-db76-11eb-87ff-fe9bbeb857fc.png)	|   `XP1_002`	| **Gulf of Oman** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316582-19c69280-db76-11eb-87ff-fe9bbeb857fc.png)	|   `XP1_002`	| **Gulf of Oman** | `TDM`, `TDM CQ`, `SDM`, `Rush`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316597-21863700-db76-11eb-969d-49f6cb167b82.png) 	|   `XP1_003`	| **Sharqi Peninsula** | `TDM`, `TDM CQ`, `SDM`, `CQ Large`, `Assault Large` | - |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316613-2945db80-db76-11eb-8a71-ea094670337b.png) 	|   `XP1_004`	| **Wake Island** | `TDM`, `TDM CQ`, `SDM`, `Assault`, `Assault Large` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316613-2945db80-db76-11eb-8a71-ea094670337b.png) 	|   `XP1_004`	| **Wake Island** | `TDM`, `TDM CQ`, `SDM`, `Assault`, `Assault Large` | `Assault`, `Assault Large` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316641-34007080-db76-11eb-899e-019b0d04c73a.png) 	|   `XP2_Factory`	| **Scrapmetal** |`TDM CQ`, `SDM`, `GM`, `CQ Dom` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316661-3cf14200-db76-11eb-809b-59d14953eaa5.png) 	|   `XP2_Office`	| **Operation 925** |`TDM CQ`, `SDM`, `GM`, `CQ Dom` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316687-467aaa00-db76-11eb-9a67-81f4700ed727.png) 	|   `XP2_Skybar`	| **Ziba Tower** |`TDM CQ`, `SDM`, `GM`, `CQ Dom` | - |
@@ -23,12 +23,12 @@ The following maps are currently officially supported.
 |   ![image](https://user-images.githubusercontent.com/57008952/124316739-5a261080-db76-11eb-8b84-e74d5b6ff6b3.png) 	|   `XP3_Alborz`	| **Alborz Mountains** | `TDM`, `TDM CQ`, `SDM`, `CQ Small`, `CQ Large` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316753-61e5b500-db76-11eb-977c-b78a172532e4.png)	|   `XP3_Desert`	| **Bandar Desert** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316774-6b6f1d00-db76-11eb-9b92-4f4d526fe115.png) 	|   `XP3_Shield`	| **Armored Shield** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316795-74f88500-db76-11eb-8419-2a0cd57ca286.png)	|   `XP3_Valley`	| **Death Valley** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316795-74f88500-db76-11eb-8419-2a0cd57ca286.png)	|   `XP3_Valley`	| **Death Valley** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316859-8a6daf00-db76-11eb-95dd-0c8671338c1a.png) 	|   `XP4_FD`	| **Markaz Monolith** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small`, `CQ Large` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316879-90fc2680-db76-11eb-9937-b1b9e7e7914b.png) 	|   `XP4_Rubble`	| **Talah Market** | `TDM`, `TDM CQ`, `SDM`, `GM`, `Assault`, `Assault Large`, `SQ Rush` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316901-98233480-db76-11eb-80bd-baf046552122.png) 	|   `XP4_Quake`	| **Epicenter** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small`, `CQ Large` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316914-a07b6f80-db76-11eb-82cb-2396a2828b76.png) 	|   `XP4_Parl`	| **Azadi Palace** | `TDM`, `TDM CQ`, `SDM`, `GM`, `CQ Small` | - |
-|   ![image](https://user-images.githubusercontent.com/57008952/124316932-a83b1400-db76-11eb-99ad-926721cfbb09.png) 	|   `XP5_001`	| **Operation Riverside** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
+|   ![image](https://user-images.githubusercontent.com/57008952/124316932-a83b1400-db76-11eb-99ad-926721cfbb09.png) 	|   `XP5_001`	| **Operation Riverside** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316951-aec98b80-db76-11eb-816d-140f9614359e.png) 	|   `XP5_002`	| **Nebandan Flats** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | `CQ Small` |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316976-b8eb8a00-db76-11eb-8207-addf58c94317.png) 	|   `XP5_003`	| **Kiasar Railroad** | `TDM`, `TDM CQ`, `SDM`, `CTF`, `CQ Small` | - |
 |   ![image](https://user-images.githubusercontent.com/57008952/124316988-bee16b00-db76-11eb-96f4-fc714fcf6fce.png) 	|   `XP5_004`	| **Sabalan Pipeline** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
