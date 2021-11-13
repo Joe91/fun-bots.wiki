@@ -1,6 +1,6 @@
-### 🏠 [Home](https://github.com/Joe91/fun-bots/wiki)
+### [Home](https://github.com/Joe91/fun-bots/wiki)
 
-### :file_folder: Setup & Configuration
+### Setup & Configuration
 <!-- Basics on installing it on a server -->
 <details>
   <summary>:gear: Installation & Upgrading </summary>
@@ -34,7 +34,7 @@
 * [:round_pushpin: Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
 </details>
 
-### :file_folder: Contribution
+### Contribution
 <!-- Basics on installing it on a server -->
 <details>
   <summary>:gear: Github Project</summary>
@@ -43,7 +43,7 @@
 * [:round_pushpin: Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
 </details>
 
-### :file_folder: Technicalities
+### Technicalities
 <!-- Basics on installing it on a server -->
 <details>
   <summary>:gear: Configurations</summary>
