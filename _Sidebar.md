@@ -5,33 +5,33 @@
 <details>
   <summary>Installation & Upgrading </summary>
 
-* [:round_pushpin: Basic installation](https://github.com/Joe91/fun-bots/wiki/basic-installation)
-* [:round_pushpin: Upgrading](https://github.com/Joe91/fun-bots/wiki/upgrading)
+* [Basic installation](https://github.com/Joe91/fun-bots/wiki/basic-installation)
+* [Upgrading](https://github.com/Joe91/fun-bots/wiki/upgrading)
 </details>
 
 <!-- Configuration related to customizing fun-bots to yourself. (Not advanced stuff) -->
 <details>
   <summary>Configuration</summary>
 
-* [:round_pushpin: Basic configuration](https://github.com/Joe91/fun-bots/wiki/Basic-Configuration)
-* [:round_pushpin: Permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions)
-* [:round_pushpin: Commands](https://github.com/Joe91/fun-bots/wiki/Basic-Commands)
-* [:round_pushpin: Telemetry](https://github.com/Joe91/fun-bots/wiki/Basic-Telemetry)
+* [Basic configuration](https://github.com/Joe91/fun-bots/wiki/Basic-Configuration)
+* [Permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions)
+* [Commands](https://github.com/Joe91/fun-bots/wiki/Basic-Commands)
+* [Telemetry](https://github.com/Joe91/fun-bots/wiki/Basic-Telemetry)
 </details>
 
 <!-- Help related to the waypoint editor, creating traces and more -->
 <details>
   <summary>Traces & Pathfinding</summary>
 
-* [:round_pushpin: Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
-* [:round_pushpin: Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
+* [Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
+* [Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
 </details>
 
 <!-- How to ues -->
 <details>
   <summary>How to use?</summary>
 
-* [:round_pushpin: Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
+* [Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
 </details>
 
 ### Contribution
@@ -39,8 +39,8 @@
 <details>
   <summary>Github Project</summary>
 
-* [:round_pushpin: Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
-* [:round_pushpin: Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
+* [Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
+* [Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
 </details>
 
 ### Technicalities
@@ -48,12 +48,12 @@
 <details>
   <summary>Configurations</summary>
 
-* [:round_pushpin: Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
-* [:round_pushpin: The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
+* [Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
+* [The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
 </details>
 <!-- Basics on installing it on a server -->
 <details>
   <summary>FunUI</summary>
 
-* [:round_pushpin: Packet List](https://github.com/Joe91/fun-bots/wiki/FunUI-Packets-List)
+* [Packet List](https://github.com/Joe91/fun-bots/wiki/FunUI-Packets-List)
 </details>
