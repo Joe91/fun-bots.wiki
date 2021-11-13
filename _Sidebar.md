@@ -3,7 +3,7 @@
 ### Setup & Configuration
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: Installation & Upgrading </summary>
+  <summary>Installation & Upgrading </summary>
 
 * [:round_pushpin: Basic installation](https://github.com/Joe91/fun-bots/wiki/basic-installation)
 * [:round_pushpin: Upgrading](https://github.com/Joe91/fun-bots/wiki/upgrading)
@@ -11,7 +11,7 @@
 
 <!-- Configuration related to customizing fun-bots to yourself. (Not advanced stuff) -->
 <details>
-  <summary>:gear: Configuration</summary>
+  <summary>Configuration</summary>
 
 * [:round_pushpin: Basic configuration](https://github.com/Joe91/fun-bots/wiki/Basic-Configuration)
 * [:round_pushpin: Permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions)
@@ -21,7 +21,7 @@
 
 <!-- Help related to the waypoint editor, creating traces and more -->
 <details>
-  <summary>:gear: Traces & Pathfinding</summary>
+  <summary>Traces & Pathfinding</summary>
 
 * [:round_pushpin: Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
 * [:round_pushpin: Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
@@ -29,7 +29,7 @@
 
 <!-- How to ues -->
 <details>
-  <summary>:gear: How to use?</summary>
+  <summary>How to use?</summary>
 
 * [:round_pushpin: Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
 </details>
@@ -37,7 +37,7 @@
 ### Contribution
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: Github Project</summary>
+  <summary>Github Project</summary>
 
 * [:round_pushpin: Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
 * [:round_pushpin: Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
@@ -46,14 +46,14 @@
 ### Technicalities
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: Configurations</summary>
+  <summary>Configurations</summary>
 
 * [:round_pushpin: Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
 * [:round_pushpin: The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
 </details>
 <!-- Basics on installing it on a server -->
 <details>
-  <summary>:gear: FunUI</summary>
+  <summary>FunUI</summary>
 
 * [:round_pushpin: Packet List](https://github.com/Joe91/fun-bots/wiki/FunUI-Packets-List)
 </details>
