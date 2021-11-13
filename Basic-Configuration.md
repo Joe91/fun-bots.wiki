@@ -1,4 +1,4 @@
-The configuration file can be found in `ext/Shared/Config.lua`. [Example](https://github.com/Joe91/fun-bots/blob/master/ext/Shared/Config.lua)
+The configuration file can be found in `ext/Shared/Config.lua`. [Example](https://github.com/Joe91/fun-bots/blob/master/ext/Shared/Config.lua)  
 The Registry file can be found in `ext/Shared/Registry/Registry.lua`. [Example](https://github.com/Joe91/fun-bots/blob/master/ext/Shared/Registry/Registry.lua)
 
 
