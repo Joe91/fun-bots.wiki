@@ -1,6 +1,7 @@
 ### Supported Maps
 The following maps are currently officially supported. (V2.3.0)
-For all following versions this maplist is part of the Repository. You can find it [here](https://github.com/Joe91/fun-bots/blob/dev/Supported-maps.md) for the new dev-branch...
+For all following versions this maplist is part of the Repository. 
+You can find it [here](https://github.com/Joe91/fun-bots/blob/dev/Supported-maps.md) for the new dev-branch...
 
 |   	   	| Technical Name | Name | Infantry supported gamemodes |   Vehicle Supported gamemodes |
 |---	|---	|---	|---	|---	|
