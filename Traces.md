@@ -1,3 +1,6 @@
+# IMPORTANT
+!!! When using the trace function: make sure to use the launch-argument `-vextdebug` on Client and Server !!!
+
 # What is a trace?
 Basically a trace is a path is what allows the bot to move around.
 
