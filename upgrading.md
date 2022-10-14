@@ -1,4 +1,4 @@
-just download the desired versinon and replace the old one.
+Just download the desired version and replace the old one.
 
 You might need to rename the folder or just replace the content.
 
