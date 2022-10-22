@@ -6,7 +6,7 @@
   <summary>Installation & Upgrading </summary>
 
 * [Basic installation](https://github.com/Joe91/fun-bots/wiki/basic-installation)
-* [Upgrading](https://github.com/Joe91/fun-bots/wiki/upgrading)
+* [Upgrading](https://github.com/Joe91/fun-bots/wiki/Upgrade)
 </details>
 
 <!-- Configuration related to customizing fun-bots to yourself. (Not advanced stuff) -->
@@ -27,20 +27,13 @@
 * [Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
 </details>
 
-<!-- How to ues -->
-<details>
-  <summary>How to use?</summary>
-
-* [Debugging](https://github.com/Joe91/fun-bots/wiki/Debugging)
-</details>
-
 ### Contribution
 <!-- Basics on installing it on a server -->
 <details>
   <summary>Github Project</summary>
 
 * [Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
-* [Contributors](https://github.com/Joe91/fun-bots/wiki/Contributors)
+* [Contributors](https://github.com/Joe91/fun-bots/blob/master/.github/CONTRIBUTING.md)
 </details>
 
 ### Technicalities
