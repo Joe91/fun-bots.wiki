@@ -1,6 +1,6 @@
 ### Supported Maps
 The following maps are currently officially supported. (V2.3.0)
-For all following versions this maplist is part of the Repository. 
+For all the following versions this maplist is part of the Repository. 
 You can find it [here](https://github.com/Joe91/fun-bots/blob/dev/Supported-maps.md) for the new dev-branch...
 
 |   	   	| Technical Name | Name | Infantry supported gamemodes |   Vehicle Supported gamemodes |
@@ -36,4 +36,4 @@ You can find it [here](https://github.com/Joe91/fun-bots/blob/dev/Supported-maps
 |   ![image](https://user-images.githubusercontent.com/57008952/124316988-bee16b00-db76-11eb-96f4-fc714fcf6fce.png) 	|   `XP5_004`	| **Sabalan Pipeline** | `TDM`, `TDM CQ`, `SDM`, `CQ Small` | - |
 
 ### :world_map: Help to expand the list
-We are still missing certain gamemodes on certain maps, help us expanding this list by [submitting new traces](https://github.com/Joe91/fun-bots/wiki).
+We are still missing certain gamemodes on certain maps, help us expand this list by [submitting new traces](https://github.com/Joe91/fun-bots/pulls).
