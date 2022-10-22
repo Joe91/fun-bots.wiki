@@ -1,4 +1,4 @@
-One way to manage the bots on your server is using chat commands. You need to have the [appropriate permissions] in order to access chat commands. Be careful when using chat commands as inappropriate use may cause lagg or even a server crash.
+One way to manage the bots on your server by using chat commands. You need to have the [appropriate permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions) in order to access chat commands. Be careful when using chat commands as inappropriate use may cause lag or even a server crash.
 
 #### Legend
 `[]` is an optional argument<br>
