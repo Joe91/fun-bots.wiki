@@ -1,8 +1,8 @@
 # IMPORTANT
-!!! When using the trace function: make sure to use the launch-argument `-vextdebug` on Client and Server !!!
+!!! When using the trace function: make sure to use the launch-argument `-vextdebug` on Client and Server!!!
 
 # What is a trace?
-Basically a trace is a path is what allows the bot to move around.
+Basically, a trace is a path that allows the bot to move around.
 
 There are currently two types of traces
 - [Infantry paths](#creating-an-infantry-path), paths which the bots will follow on foot.
@@ -10,26 +10,27 @@ There are currently two types of traces
 - Helicopters and planes are not (yet) supported.
 
 # Creating a trace
-In order to create a trace, you need to have a server running fun-bots (we recommend the latest version, [available here](https://github.com/Joe91/fun-bots/wiki/basic-installation)). You also need to have the appropriate [permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions) to create a path.
+In order to create a trace, you need to have a server running fun-bots (we recommend the latest version, [available here](https://github.com/Joe91/fun-bots/releases)). You also need to have the appropriate [permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions) to create a path.
 
 You can open the fun-bots settings menu using `F12` and clicking the `WAYPOINT-EDITOR` button.
+
 ![image](https://user-images.githubusercontent.com/57008952/124329873-88164f80-db8c-11eb-8a75-a4854c850076.png)
 
 You are greeted by a lot of [buttons and options](https://user-images.githubusercontent.com/57008952/124329917-a0866a00-db8c-11eb-812e-e95070022b15.png)
 
 More information will be added later.
 
-#### Sharing your new traces with the community
-When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots. Please see [link coming soon](/#) on how to share it.
+#### **(Coming Soon)** Sharing your new traces with the community
+When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots.
 
 ## Creating an infantry path
-Infantry paths are different for each gamemode but all follow the same principle.
+Infantry paths are different for each gamemode, but all follow the same principle.
 
 ### Infantry paths for any Conquest or Assault gamemode
 The following paths are required to create a full map trace for any conquest or assault gamemode.
 
-1. Create a spawn point at the principal deploy points. (Red circle on the image below). This can be a strait line, a circle or anything else you want. Bots spawn on this path line. When your path is complete, save the trace.
-We need to add the objective to this path. Select the waypoint using the waypoint-editor and pressing Q on any node (red dots), open the Venice Unleashed console whilst the waypoint is selected and enter `funbots.AddObjective <base us/base ru>` based on the deploy location. [Example](https://user-images.githubusercontent.com/57008952/124329949-b8f68480-db8c-11eb-9f7c-4e7891faf4cf.png) - [Success](https://user-images.githubusercontent.com/57008952/124329957-c27fec80-db8c-11eb-9448-f111a39d3d36.png)
+1. Create a spawn point at the principal deploy points. (Red circle in the image below). This can be a straight line, a circle or anything else you want. Bots spawn on this path line. When your path is complete, save the trace.
+We need to add the objective to this path. Select the waypoint using the waypoint-editor and press Q on any node (red dots), open the Venice Unleashed console whilst the waypoint is selected and enter `funbots.AddObjective <base us/base ru>` based on the deploy location. [Example](https://user-images.githubusercontent.com/57008952/124329949-b8f68480-db8c-11eb-9f7c-4e7891faf4cf.png) - [Success](https://user-images.githubusercontent.com/57008952/124329957-c27fec80-db8c-11eb-9448-f111a39d3d36.png)
 
 2. Create a path around flag A (Point A with a Green circle around it on the image below). Bots will spawn on this based on your fun-bots configuration.
 Just like the deployment point, we need to add the objective `A` to the path around the flag, do the exact same except instead of `<base us/base ru>`, enter `A` as objective.
@@ -38,12 +39,12 @@ Just like the deployment point, we need to add the objective `A` to the path aro
 You do not need to give this an objective, bots will automatically use the appropriate path between two points.
    
 4. You need to create a path around all other flags (flag B, C, D, etc.), just like in the 2nd example.
-Create a path between all other flags (Colored orange on the image below). Every flag should be connected to each-other. Label the paths with all the connecting objectives. For exampe a path connectiong `A` and `B` has to have these two objectives on it.
+Create a path between all other flags (Colored orange on the image below). Every flag should be connected to each-other. Label the paths with all the connecting objectives. For example a path connecting `A` and `B` has to have these two objectives on it.
 
 5. Save it (Go to `CLIENT` in the `WAYPOINT-EDITOR`, and click `SAVE`. Do the same for the `SERVER` button.)
 You should receive confirmation (yell) once it's saved.
    
-And you're done, that is the basic path you need for infantry. You can create multiple paths to same objectives as long as the start and end have an objective.
+And you're done, that is the basic path you need for infantry. You can create multiple paths to the same objectives as long as the start and end have an objective.
 
 ![Tracing scheme](https://user-images.githubusercontent.com/57008952/124329981-ce6bae80-db8c-11eb-89c5-e9f13d1e6ec0.png)
 
@@ -61,17 +62,17 @@ The following paths are required to create a full map trace for any Rush gamemod
 - you need paths around each mcom (not directly at, but around)
 - you need very short paths directly on the mcomcs
 - you need paths from every attacker-base to the mcoms
-- you need paths connecting the mcomcs of the current stage
+- you need paths connecting the mcoms of the current stage
 - you need paths from the mcoms to the next mcoms (after they are destroyed)
 
 --> pictures coming soon ;-)
 
 ### Some special things
 Naming of the objectives:
-You need to use correct indexes:
+You need to use the correct indexes:
 - mcoms start with index 1 up to the last mcom.
 	- `mcom 1`, `mcom 2`, `mcom 3`, ...
-- bases start with definding Base 1:
+- bases start with defining Base 1:
 	- `base ru 1`, `base ru 2`, `base ru 3`,
 	- `base ru 0` == `base us 1`
 	- no need to create attacking bases, but it makes it a lot easier to create separated ones
