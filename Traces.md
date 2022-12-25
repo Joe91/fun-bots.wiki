@@ -12,16 +12,27 @@ There are currently two types of traces
 # Creating a trace
 In order to create a trace, you need to have a server running fun-bots (we recommend the latest version, [available here](https://github.com/Joe91/fun-bots/releases)). You also need to have the appropriate [permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions) to create a path.
 
+There is a 3-Part-Turial on Youtube. It's recommended to watch these tutorials before you start.
+
+### Tutorial Part 1 (Basics and Conquest): 
+https://youtu.be/2YbZeHu3ZUk
+
+### Tutorial Part 2 (Vehicles):
+https://youtu.be/uFOa-Jfi-9M
+
+### Tutorial Part 3 (Rush):
+https://youtu.be/jHCL7Vi18xk
+
+
 You can open the fun-bots settings menu using `F12` and clicking the `WAYPOINT-EDITOR` button.
 
 ![image](https://user-images.githubusercontent.com/57008952/124329873-88164f80-db8c-11eb-8a75-a4854c850076.png)
 
 You are greeted by a lot of [buttons and options](https://user-images.githubusercontent.com/57008952/124329917-a0866a00-db8c-11eb-812e-e95070022b15.png)
 
-More information will be added later.
 
-#### **(Coming Soon)** Sharing your new traces with the community
-When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots.
+#### Sharing your new traces with the community
+When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots. Therefore just post you map on the discord-server or sent it to me...
 
 ## Creating an infantry path
 Infantry paths are different for each gamemode, but all follow the same principle.
