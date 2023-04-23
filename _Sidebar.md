@@ -44,9 +44,3 @@
 * [Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
 * [The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
 </details>
-<!-- Basics on installing it on a server -->
-<details>
-  <summary>FunUI</summary>
-
-* [Packet List](https://github.com/Joe91/fun-bots/wiki/FunUI-Packets-List)
-</details>
