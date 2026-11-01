@@ -1,18 +1,28 @@
 # IMPORTANT
 !!! When using the trace function: make sure to use the launch-argument `-vextdebug` on Client and Server!!!
 
+# New navigation (since 3.6.0)
+On Conquest, Rush, Squad Rush, Tank Superiority and Domination the bots walk a **navigation mesh** at the objectives and spawns and use the recorded paths only **between** them. MCOMs, vehicles and spawns come from the game. For these modes you therefore only need:
+
+- **Paths on foot** from each base, spawn and capture point (or MCOM) to its neighbours, linked where they meet. A path only has to reach into an area; no objective names, `base ...`, `mcom N interact` paths or spawn paths are needed.
+- **Vehicle paths**: drive them; a path traced in a vehicle gets its vehicle tag by itself.
+
+The mesh is made and the paths are cut at it with the debug-server (`tools/debug-server`, also started from the fun-bots-helper). The full guide is in the repository: [Supporting a new map (NEW_MAP.md)](https://github.com/Joe91/fun-bots/blob/master/tools/debug-server/NEW_MAP.md). Layouts can even get their paths recorded by bots there.
+
+The rest of this page describes recording paths by hand. Everything in it is still needed for the modes without a mesh (Team / Squad Deathmatch, Gun Master, Scavenger, Capture the Flag) and for community maps; on levels with a mesh, objectives and Rush labels on foot paths are not needed.
+
 # What is a trace?
 Basically, a trace is a path that allows the bot to move around.
 
-There are currently two types of traces
+There are currently these types of traces
 - [Infantry paths](#creating-an-infantry-path), paths which the bots will follow on foot.
 - [Land vehicle paths](#creating-a-land-vehicle-path), paths which the bots will follow when in any land vehicle.
-- Helicopters and planes are not (yet) supported.
+- Air vehicles need no paths: jets and helicopters fly by themselves (water and air paths can still be tagged with `funbots.AddVehiclePath <land / water / air>`).
 
 # Creating a trace
 In order to create a trace, you need to have a server running fun-bots (we recommend the latest version, [available here](https://github.com/Joe91/fun-bots/releases)). You also need to have the appropriate [permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions) to create a path.
 
-There is a 3-Part-Turial on Youtube. It's recommended to watch these tutorials before you start.
+There is a 3-part tutorial on YouTube (recorded before the navigation mesh). It's recommended to watch these tutorials before you start.
 
 ### Tutorial Part 1 (Basics and Conquest): 
 https://youtu.be/2YbZeHu3ZUk
@@ -32,7 +42,7 @@ You are greeted by a lot of [buttons and options](https://user-images.githubuser
 
 
 #### Sharing your new traces with the community
-When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots. Therefore just post you map on the discord-server or sent it to me...
+When you have created a new share or updated an existing path, and it's of good quality, you can share it with the rest of the community and add it to traces database included in fun-bots. Post your map on the [Discord server](https://discord.com/invite/FKamccAEqz) or open a [pull request](https://github.com/Joe91/fun-bots/pulls) with your map file (fun-bots-helper: *Traces → Export* writes it to `mapfiles/`).
 
 ## Creating an infantry path
 Infantry paths are different for each gamemode, but all follow the same principle.
@@ -67,11 +77,11 @@ And you're done, that is the basic path you need for infantry. You can create mu
 You can create a separate spawn point by using the `A spawn` objective. Please note that a bot will always spawn on the first node of a spawn-path.
 
 ### Infantry path for Rush
-The following paths are required to create a full map trace for any Rush gamemode.
+The following paths are required to create a full map trace for any Rush gamemode **without a navigation mesh** (with a mesh, the MCOMs are found and numbered by the mod).
 
 - you need a base path for every defender-base and every attacker base (attacker-bases are the defender base from one index before, if no own base is defined)
 - you need paths around each mcom (not directly at, but around)
-- you need very short paths directly on the mcomcs
+- you need very short paths directly on the mcoms (the action is set with `funbots.AddMcom`)
 - you need paths from every attacker-base to the mcoms
 - you need paths connecting the mcoms of the current stage
 - you need paths from the mcoms to the next mcoms (after they are destroyed)
@@ -91,9 +101,9 @@ You need to use the correct indexes:
 	- path on mcom 1: `mcom 1 interact` and so on...
 
 ## Creating a land-vehicle path
-The following paths are used by bots for land vehicles.
+The following paths are used by bots for land vehicles. On levels with a navigation mesh the vehicles and their teams are found by themselves, step 1 is not needed there.
 
-1. Create a path from an objective to a nearby vehicle, the objective of this path should be `vehicle <uniqueName>`. At the end of the path when you are extremely close to the vehicle. Save the path and select the latest point of that path, open the Venice Unleashed console and enter `AddVehicle` whilst looking at the vehicle.
+1. Create a path from an objective to a nearby vehicle, the objective of this path should be `vehicle <uniqueName>`. At the end of the path when you are extremely close to the vehicle. Save the path and select the latest point of that path, open the Venice Unleashed console and enter `funbots.AddVehicle` whilst looking at the vehicle.
 2. Trace a path (we highly recommend having this separate from the infantry paths, as vehicles drive on roads and infantry are not supposed to walk on the roads) for the vehicle. Follow the same guidelines as for infantry paths.
 3. Save it (Go to `CLIENT` in the `WAYPOINT-EDITOR`, and click `SAVE`. Do the same for the `SERVER` button.)
    You should receive confirmation (yell) once it's saved.

@@ -1,4 +1,4 @@
-[![Support Server](https://img.shields.io/discord/862736286774198322.svg?label=Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/K44VsQsKnx)
+[![Support Server](https://img.shields.io/discord/862736286774198322.svg?label=Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.com/invite/FKamccAEqz)
 
 Before setting up fun-bots, you need to have a [Venice Unleashed](https://veniceunleashed.net/) server setup. [How do I setup a Venice Unleashed server?](https://docs.veniceunleashed.net/hosting/prereq/) Please note that we cannot help you with setting up your Venice Unleashed server.
 
@@ -28,8 +28,10 @@ Download the version you'd like to use for fun-bots. We recommend to download a 
 | Pre-Releases | [Download here](https://github.com/Joe91/fun-bots/releases) | Less stable, contains more features, but also may contain more issues |
 | Development Builds | [Download here](https://github.com/Joe91/fun-bots/tags) | Untested versions of fun-bots, fresh from the development team |
 
+All three are also published on [VUMM](https://github.com/BF3RM/vumm-cli) as the mod `fun-bots`: the tag `latest` holds the releases, `beta` the release candidates and `dev` the development builds. Install it with VUMM instead of the steps below if you manage your mods with it.
+
 ### 🖱️ Installing it
-Installing fun-bots is extremely easy. Unpack the compressed file into the `Admin/mods` directory (see the [documentation on mods](https://docs.veniceunleashed.net/hosting/mods/)). It should look like this after on Windows, but your folder name may look different (the 4 numbers after fun-bots are the version you downloaded).
+Installing fun-bots is extremely easy. Unpack the compressed file into the `Admin/mods` directory (see the [documentation on mods](https://docs.veniceunleashed.net/hosting/mods/)). It should look like this after on Windows, but your folder name may look different (it may carry the version you downloaded).
 
 ![Image](https://user-images.githubusercontent.com/57008952/124305709-bdf40d80-db65-11eb-9683-5524fd9e71f8.png)
 

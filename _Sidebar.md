@@ -16,31 +16,22 @@
 * [Basic configuration](https://github.com/Joe91/fun-bots/wiki/Basic-Configuration)
 * [Permissions](https://github.com/Joe91/fun-bots/wiki/Basic-Permissions)
 * [Commands](https://github.com/Joe91/fun-bots/wiki/Basic-Commands)
-* [Telemetry](https://github.com/Joe91/fun-bots/wiki/Basic-Telemetry)
 </details>
 
 <!-- Help related to the waypoint editor, creating traces and more -->
 <details>
-  <summary>Traces & Pathfinding</summary>
+  <summary>Maps & Navigation</summary>
 
 * [Supported maps](https://github.com/Joe91/fun-bots/wiki/Supported-maps)
-* [Traces](https://github.com/Joe91/fun-bots/wiki/Traces)
+* [Traces and navigation](https://github.com/Joe91/fun-bots/wiki/Traces)
 </details>
 
 ### Contribution
-<!-- Basics on installing it on a server -->
 <details>
   <summary>Github Project</summary>
 
 * [Release cycle](https://github.com/Joe91/fun-bots/wiki/Release-cycle)
 * [Contributors](https://github.com/Joe91/fun-bots/blob/master/.github/CONTRIBUTING.md)
-</details>
-
-### Technicalities
-<!-- Basics on installing it on a server -->
-<details>
-  <summary>Configurations</summary>
-
-* [Config Manager & Template](https://github.com/Joe91/fun-bots/wiki/Configuration-Manager-and-Template)
-* [The Registry](https://github.com/Joe91/fun-bots/wiki/Registry)
+* [Developer guide](https://github.com/Joe91/fun-bots/blob/master/docs/DEVELOPER_GUIDE.md)
+* [Database class](https://github.com/Joe91/fun-bots/wiki/Database)
 </details>
